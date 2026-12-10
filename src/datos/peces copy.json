@@ -1,0 +1,169 @@
+{
+  "peces": [
+    {
+      "id": "pez-001",
+      "especie": "Lucio",
+      "pesoKg": 4.2,
+      "longitudCm": 78,
+      "tecnica": "Spinning",
+      "esCapturaYSuelta": true,
+      "tipoAgua": "Dulce",
+      "zonaId": "zona-embalse-valmayor",
+      "notas": "Capturado con jerkbait al amanecer cerca de los juncos"
+    },
+    {
+      "id": "pez-002",
+      "especie": "Trucha Común",
+      "pesoKg": 0.85,
+      "longitudCm": 34,
+      "tecnica": "Mosca",
+      "esCapturaYSuelta": true,
+      "tipoAgua": "Dulce",
+      "zonaId": "zona-rio-tormes",
+      "notas": "Mosca seca en corriente rápida a última hora de la tarde"
+    },
+    {
+      "id": "pez-003",
+      "especie": "Lubina",
+      "pesoKg": 2.15,
+      "longitudCm": 52,
+      "tecnica": "Surfcasting",
+      "esCapturaYSuelta": false,
+      "tipoAgua": "Salada",
+      "zonaId": "zona-costa-cadiz",
+      "notas": "Con tita bibi y mar de fondo moderado"
+    },
+    {
+      "id": "pez-005",
+      "especie": "Siluro",
+      "pesoKg": 28.5,
+      "longitudCm": 155,
+      "tecnica": "Spinning",
+      "esCapturaYSuelta": true,
+      "tipoAgua": "Dulce",
+      "zonaId": "zona-rio-ebro",
+      "notas": "Pelea larga en pozo profundo al atardecer"
+    },
+    {
+      "id": "pez-006",
+      "especie": "Dorada",
+      "pesoKg": 1.3,
+      "longitudCm": 41,
+      "tecnica": "Surfcasting",
+      "esCapturaYSuelta": false,
+      "tipoAgua": "Salada",
+      "zonaId": "zona-costa-huelva",
+      "notas": "Cebo de cangrejo verde durante la pleamar"
+    },
+    {
+      "id": "pez-007",
+      "especie": "Barbo Común",
+      "pesoKg": 2.9,
+      "longitudCm": 59,
+      "tecnica": "Spinning",
+      "esCapturaYSuelta": true,
+      "tipoAgua": "Dulce",
+      "zonaId": "zona-rio-tajo",
+      "notas": "Cucharilla giratoria del número 3 en tabla somera"
+    },
+    {
+      "id": "pez-008",
+      "especie": "Carpa Común",
+      "pesoKg": 8.4,
+      "longitudCm": 72,
+      "tecnica": "Surfcasting",
+      "esCapturaYSuelta": true,
+      "tipoAgua": "Dulce",
+      "zonaId": "zona-embalse-almendra",
+      "notas": "Montaje de fondo con maíz dulce"
+    },
+    {
+      "id": "pez-009",
+      "especie": "Anjova",
+      "pesoKg": 3.8,
+      "longitudCm": 69,
+      "tecnica": "Spinning",
+      "esCapturaYSuelta": true,
+      "tipoAgua": "Salada",
+      "zonaId": "zona-delta-ebro",
+      "notas": "Ataque en superficie con paseante al alba"
+    },
+    {
+      "id": "pez-010",
+      "especie": "Sargo",
+      "pesoKg": 0.95,
+      "longitudCm": 36,
+      "tecnica": "Surfcasting",
+      "esCapturaYSuelta": false,
+      "tipoAgua": "Salada",
+      "zonaId": "zona-costa-asturias",
+      "notas": "En espuma de rompiente con gusana de tubo"
+    },
+    {
+      "id": "pez-011",
+      "especie": "Trucha Arcoíris",
+      "pesoKg": 1.45,
+      "longitudCm": 46,
+      "tecnica": "Mosca",
+      "esCapturaYSuelta": true,
+      "tipoAgua": "Dulce",
+      "zonaId": "zona-rio-porma",
+      "notas": "Ninfa con cabeza de tungsteno en postura profunda"
+    },
+    {
+      "id": "pez-012",
+      "especie": "Lucioperca",
+      "pesoKg": 3.1,
+      "longitudCm": 65,
+      "tecnica": "Spinning",
+      "esCapturaYSuelta": true,
+      "tipoAgua": "Dulce",
+      "zonaId": "zona-embalse-mequinenza",
+      "notas": "Picada sutil en caída con vinilo plomado"
+    },
+    {
+      "id": "pez-013",
+      "especie": "Palometón",
+      "pesoKg": 6.2,
+      "longitudCm": 84,
+      "tecnica": "Spinning",
+      "esCapturaYSuelta": true,
+      "tipoAgua": "Salada",
+      "zonaId": "zona-costa-valencia",
+      "notas": "Señuelo de superficie recogido a alta velocidad"
+    },
+    {
+      "id": "pez-014",
+      "especie": "Reo",
+      "pesoKg": 1.75,
+      "longitudCm": 51,
+      "tecnica": "Mosca",
+      "esCapturaYSuelta": true,
+      "tipoAgua": "Dulce",
+      "zonaId": "zona-rio-eo",
+      "notas": "Capturado en pozo de aguas tranquilas tras lluvia"
+    },
+    {
+      "id": "pez-015",
+      "especie": "Baila",
+      "pesoKg": 1.1,
+      "longitudCm": 42,
+      "tecnica": "Surfcasting",
+      "esCapturaYSuelta": false,
+      "tipoAgua": "Salada",
+      "zonaId": "zona-costa-almeria",
+      "notas": "Playa de arena fina con lombriz coreana"
+    },
+    {
+      "especie": "11",
+      "pesoKg": 23,
+      "longitudCm": 88.1,
+      "tecnica": "Spinning",
+      "esCapturaYSuelta": true,
+      "tipoAgua": "Salada",
+      "notas": "1231",
+      "zonaId": "11",
+      "id": "MGoPdOI"
+    }
+  ]
+}
