@@ -23,15 +23,15 @@
       "notas": "Mosca seca en corriente rápida a última hora de la tarde"
     },
     {
-      "id": "pez-003",
       "especie": "Lubina",
       "pesoKg": 2.15,
       "longitudCm": 52,
       "tecnica": "Surfcasting",
       "esCapturaYSuelta": false,
       "tipoAgua": "Salada",
+      "notas": "Con tita bibi y mar de fondo mod",
       "zonaId": "zona-costa-cadiz",
-      "notas": "Con tita bibi y mar de fondo moderado"
+      "id": "pez-003"
     },
     {
       "id": "pez-005",
@@ -56,15 +56,15 @@
       "notas": "Cebo de cangrejo verde durante la pleamar"
     },
     {
-      "id": "pez-007",
       "especie": "Barbo Común",
       "pesoKg": 2.9,
-      "longitudCm": 59,
+      "longitudCm": 6,
       "tecnica": "Spinning",
       "esCapturaYSuelta": true,
       "tipoAgua": "Dulce",
+      "notas": "Cucharilla giratoria del número 3 en tabla somera",
       "zonaId": "zona-rio-tajo",
-      "notas": "Cucharilla giratoria del número 3 en tabla somera"
+      "id": "pez-007"
     },
     {
       "id": "pez-008",
@@ -142,28 +142,6 @@
       "tipoAgua": "Dulce",
       "zonaId": "zona-rio-eo",
       "notas": "Capturado en pozo de aguas tranquilas tras lluvia"
-    },
-    {
-      "id": "pez-015",
-      "especie": "Baila",
-      "pesoKg": 1.1,
-      "longitudCm": 42,
-      "tecnica": "Surfcasting",
-      "esCapturaYSuelta": false,
-      "tipoAgua": "Salada",
-      "zonaId": "zona-costa-almeria",
-      "notas": "Playa de arena fina con lombriz coreana"
-    },
-    {
-      "especie": "11",
-      "pesoKg": 23,
-      "longitudCm": 88.1,
-      "tecnica": "Spinning",
-      "esCapturaYSuelta": true,
-      "tipoAgua": "Salada",
-      "notas": "1231",
-      "zonaId": "11",
-      "id": "MGoPdOI"
     }
   ]
 }
