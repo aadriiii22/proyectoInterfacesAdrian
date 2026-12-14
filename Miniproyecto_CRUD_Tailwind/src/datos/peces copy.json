@@ -153,17 +153,6 @@
       "tipoAgua": "Salada",
       "zonaId": "zona-costa-almeria",
       "notas": "Playa de arena fina con lombriz coreana"
-    },
-    {
-      "especie": "11",
-      "pesoKg": 23,
-      "longitudCm": 88.1,
-      "tecnica": "Spinning",
-      "esCapturaYSuelta": true,
-      "tipoAgua": "Salada",
-      "notas": "1231",
-      "zonaId": "11",
-      "id": "MGoPdOI"
     }
   ]
 }
