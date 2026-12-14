@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-[#0B192C] text-slate-100 font-sans antialiased;
+}
